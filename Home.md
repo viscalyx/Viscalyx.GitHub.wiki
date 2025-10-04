@@ -1,6 +1,6 @@
 # Welcome to the Viscalyx.GitHub wiki
 
-<sup>*Viscalyx.GitHub v0.2.0-preview0002*</sup>
+<sup>*Viscalyx.GitHub v0.2.0*</sup>
 
 Here you will find all the information you need to make use of the Viscalyx.GitHub.
 
