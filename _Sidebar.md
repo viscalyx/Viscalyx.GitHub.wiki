@@ -8,3 +8,4 @@
 
 - [Get-GitHubRelease](Get‑GitHubRelease)
 - [Get-GitHubReleaseAsset](Get‑GitHubReleaseAsset)
+- [Save-GitHubReleaseAsset](Save‑GitHubReleaseAsset)
